@@ -1,0 +1,9 @@
+{
+  "endpoints": {
+    "productsList": "productsList"
+  },
+  "codes": {
+    "ok": 200
+  },
+  "priceFormat": "^Rs\\. \\d+$"
+}

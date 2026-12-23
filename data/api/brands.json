@@ -1,0 +1,8 @@
+{
+  "endpoints": {
+    "brandsList": "brandsList"
+  },
+  "codes": {
+    "ok": 200
+  }
+}

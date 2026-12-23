@@ -1,0 +1,10 @@
+{
+  "endpoints": {
+    "createAccount": "createAccount",
+    "deleteAccount": "deleteAccount"
+  },
+  "codes": {
+    "created": 201,
+    "deleted": 200
+  }
+}
